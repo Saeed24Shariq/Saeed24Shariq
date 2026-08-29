@@ -134,11 +134,3 @@ Full Stack & Backend AI Engineer specializing in Java, Spring Boot, Quarkus, Mic
 📐 <strong>Engineering Practices</strong> — Software Architecture, Software Design, Scalable System Design
 
 </p>
-
-<p>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saeed24shariq&show_icons=true&locale=en&layout=compact" alt="saeed24shariq" />
-</p>
-
-<p>
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=saeed24shariq&show_icons=true&locale=en" alt="saeed24shariq" />
-</p>
