@@ -62,11 +62,11 @@ Full Stack & Backend AI Engineer specializing in Java, Spring Boot, Quarkus, Mic
 </a>
 
 <a href="https://ffmpeg.org/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/ffmpeg/ffmpeg-icon.svg" alt="ffmpeg" width="40" height="40"/>
+<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="ffmpeg" />
 </a>
 
-<a href="https://github.com/openai/whisper" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/whisper.svg" alt="whisper" width="40" height="40"/>
+<a href="https://github.com/ggml-org/whisper.cpp" target="_blank" rel="noreferrer">
+<img src="https://img.shields.io/badge/whisper.cpp-000000?style=for-the-badge&logo=github&logoColor=white" alt="whisper.cpp" />
 </a>
 
 <a href="https://react.dev/" target="_blank" rel="noreferrer">
