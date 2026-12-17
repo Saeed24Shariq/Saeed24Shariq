@@ -4,11 +4,9 @@
 Full Stack & Backend AI Engineer specializing in Java, Spring Boot, Quarkus, Microservices, and AI-powered backend systems. Experienced in building scalable, high-performance applications using modern software architecture, distributed systems, event-driven architectures, and AI technologies. Passionate about designing robust backend systems, intelligent automation, RESTful APIs, and seamless full-stack experiences.
 </h3>
 
-* 🔭 I’m currently working on **Ghaznix CashFlow**
+* 🔭 I’m currently working on **ilmisys ERP**
 
-* 🌱 I’m currently learning **AI Engineering, Spring AI, LLMs, RAG, and AI Automation**
-
-* 👯 I’m looking to collaborate on **AI, Backend, and Full Stack projects**
+* 👯 I’m looking to collaborate on **AI, Backend, AI Engineering, Spring AI, LLMs, RAG, and AI Automation, and Full Stack projects**
 
 * 👨‍💻 All of my projects are available at [Portfolio](https://saeed24shariq.github.io/Portfolio/)
 
